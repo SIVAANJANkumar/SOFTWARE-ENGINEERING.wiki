@@ -1,0 +1,6 @@
+Welcome to the SOFTWARE-ENGINEERING wiki!
+![ONLINE VOTING SYSTEM](https://user-images.githubusercontent.com/113224286/190959590-8a2a13de-fdb4-4f8f-a816-6b85bb8e98fb.png)
+![LIBRARY MANAGEMENT SYSTEM](https://user-images.githubusercontent.com/113224286/190959666-148bdad8-dd6a-46ef-b246-3f7cf348c14c.png)
+![ONLINE SHOPPING SYSTEM](https://user-images.githubusercontent.com/113224286/190959699-07947e7f-c97b-4a5b-b9f5-9d681e1e1f9c.png)
+![ONLINE RAILWAY RESERVATION SYSTEM](https://user-images.githubusercontent.com/113224286/190959722-c163796d-ced7-4866-9428-d2d2f380220f.png)
+
