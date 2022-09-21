@@ -6,6 +6,6 @@ Welcome to the SOFTWARE-ENGINEERING wiki!
 ![ONLINE RAILWAY RESERVATION SYSTEM](https://user-images.githubusercontent.com/113224286/190959722-c163796d-ced7-4866-9428-d2d2f380220f.png)
 ![HOSPITAL MANAGEMENT SYSTEM](https://user-images.githubusercontent.com/113224286/190970962-0210b3b8-cb2a-4edf-ae9f-fa3d61d14128.png)
 ![ATM SYSTEM](https://user-images.githubusercontent.com/113224286/190981198-5ef85e1d-f77f-4ff9-a16e-00da0dfd30ba.png)
-[ONLINE AIRLINE RESERVATION SYSTEM CLASS DIAGRAM](https://user-images.githubusercontent.com/113224286/191414028-a3f9a3ca-73ce-4c8a-9ccd-59bfd9855cac.png)
 ![ONLINE AIRLINE RESERVATION SYSTEM](https://user-images.githubusercontent.com/113224286/191184573-08ba4eea-a28b-4556-960e-569904d3a947.png)
+![ONLINE AIRLINE RESERVATION SYSTEM CLASS DIAGRAM](https://user-images.githubusercontent.com/113224286/191414273-fcb11538-a3ec-4806-b504-972f780e7ccd.png)
 
