@@ -1,5 +1,4 @@
 
-Welcome to the SOFTWARE-ENGINEERING wiki!
 ![ONLINE VOTING SYSTEM](https://user-images.githubusercontent.com/113224286/190959590-8a2a13de-fdb4-4f8f-a816-6b85bb8e98fb.png)
 ![LIBRARY MANAGEMENT SYSTEM](https://user-images.githubusercontent.com/113224286/190959666-148bdad8-dd6a-46ef-b246-3f7cf348c14c.png)
 ![ONLINE SHOPPING SYSTEM](https://user-images.githubusercontent.com/113224286/190959699-07947e7f-c97b-4a5b-b9f5-9d681e1e1f9c.png)
@@ -13,4 +12,5 @@ Welcome to the SOFTWARE-ENGINEERING wiki!
 ![LIBRARY MANAGEMENT SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191430261-b1fffbd6-dbaf-4cad-90e4-4b63b41e84c2.png)
 ![ONLINE SHOPPING SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191430296-fbd454fb-3efd-4b5b-8476-bf9638358641.png)
 ![ONLINE RAILWAY RESERVATION SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191430326-472b212d-5d8d-438f-b44a-2971e557d5bd.png)
+![HOSPITAL MANAGEMENT SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191446299-c8fdfe1d-5cb0-4eba-b6ca-ce13a3bb2673.png)
 
