@@ -19,6 +19,7 @@
 ![PALINDROME OR NOT](https://user-images.githubusercontent.com/113224286/191658238-7c6d10c8-0ef5-4e53-b91f-f2f9a4e36cba.png)
 ![Swap of two characters](https://user-images.githubusercontent.com/113224286/191664250-62d872d4-8cad-4348-bcc7-1a8e9a5e09e7.png)
 ![Length of a string](https://user-images.githubusercontent.com/113224286/191693925-fa934865-0981-42dd-9a0e-3255a4c14dd3.png)
+![Quotient and remainder](https://user-images.githubusercontent.com/113224286/191699423-2b48de36-1156-440e-b732-246309f94010.png)
 ![Largest among three numbers using raptor](https://user-images.githubusercontent.com/113224286/191658258-f119b4c9-bd23-45dd-9f62-ba323f361c13.png)
 ![Cyclomatic complexuty](https://user-images.githubusercontent.com/113224286/191672688-5066ea41-03a4-416c-a06d-f20605a290f3.png)
 
