@@ -17,5 +17,6 @@
 ![ONLINE RAILWAY RESERVATION SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191430326-472b212d-5d8d-438f-b44a-2971e557d5bd.png)
 ![HOSPITAL MANAGEMENT SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191446299-c8fdfe1d-5cb0-4eba-b6ca-ce13a3bb2673.png)
 ![PALINDROME OR NOT](https://user-images.githubusercontent.com/113224286/191658238-7c6d10c8-0ef5-4e53-b91f-f2f9a4e36cba.png)
+![Swap of two characters](https://user-images.githubusercontent.com/113224286/191664250-62d872d4-8cad-4348-bcc7-1a8e9a5e09e7.png)
 ![Largest among three numbers using raptor](https://user-images.githubusercontent.com/113224286/191658258-f119b4c9-bd23-45dd-9f62-ba323f361c13.png)
 
