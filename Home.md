@@ -17,6 +17,7 @@
 ![ONLINE RAILWAY RESERVATION SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191430326-472b212d-5d8d-438f-b44a-2971e557d5bd.png)
 ![HOSPITAL MANAGEMENT SYSTEM ACTIVITY DIAGRAM](https://user-images.githubusercontent.com/113224286/191446299-c8fdfe1d-5cb0-4eba-b6ca-ce13a3bb2673.png)
 ![PALINDROME OR NOT](https://user-images.githubusercontent.com/113224286/191658238-7c6d10c8-0ef5-4e53-b91f-f2f9a4e36cba.png)
+![Fibonacci series](https://user-images.githubusercontent.com/113224286/191702731-45137d9a-74da-4c6c-a7f1-a4f14c0f1bcf.png)
 ![Swap of two characters](https://user-images.githubusercontent.com/113224286/191664250-62d872d4-8cad-4348-bcc7-1a8e9a5e09e7.png)
 ![Length of a string](https://user-images.githubusercontent.com/113224286/191693925-fa934865-0981-42dd-9a0e-3255a4c14dd3.png)
 ![Quotient and remainder](https://user-images.githubusercontent.com/113224286/191699423-2b48de36-1156-440e-b732-246309f94010.png)
